@@ -35,7 +35,7 @@ jobs:
           (cd packages/rboto-sns && ../../.venv/bin/maturin develop --release --locked)
           (cd packages/rboto-sqs && ../../.venv/bin/maturin develop --release --locked)
           (cd packages/rboto-dynamodb && ../../.venv/bin/maturin develop --release --locked)
-      - uses: CodSpeedHQ/action@af75f77f17a054769abefaa42fe8dc2975469b5f # v5.6.3
+      - uses: CodSpeedHQ/action@ca909ca8b60401c041f627a1d9117aa90dce9524 # v5.8.1
         with:
           mode: walltime
           run: .venv/bin/pytest benchmarks --codspeed
